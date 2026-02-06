@@ -1,0 +1,106 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Database
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+monitor.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.bak
+*.backup
+temp*.txt
+*.temp
+
+# Claude
+.claude/
+
+# ==================== 数据文件 (DO NOT COMMIT) ====================
+# JSON files - 可能包含敏感数据或大文件
+*.json
+!package.json
+!package-lock.json
+!**/package.json
+!**/package-lock.json
+
+# TXT files - 可能包含敏感信息或临时输出
+*.txt
+!README.txt
+!LICENSE.txt
+!**/README.txt
+!**/LICENSE.txt
+!requirements.txt
+
+# Reports and output files
+*_report.txt
+*_report.json
+*_screening*.txt
+*_screening*.json
+*_opportunities*.json
+top100_report.txt
+top30_report.txt
+screening_report.txt
+tencent_api_screening_final.json
+low_buy_opportunities.json
+final_screening_top100.json
+tencent_screening_result.json
+screening_result.json
+
+# ==================== 隐私信息 (DO NOT COMMIT) ====================
+config.ini
+config.py
+.gitee_token
+.tokens
+*_key.ini
+*_secret.ini
+*.key
+*.pem
+*.cert
+credentials.xml
+secrets.json
+
+# Data directories
+data/
+charts/
+
+# Session files
+会话记录*.txt
+部署指南.md
+nul
